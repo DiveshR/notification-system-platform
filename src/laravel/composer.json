@@ -12,7 +12,10 @@
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
+<<<<<<< HEAD
         "friendsofphp/php-cs-fixer": "^3.95",
+=======
+>>>>>>> 3f7818ffec27ea3e7ea4919ef11e498f4f65b143
         "laravel/pail": "^1.2.5",
         "laravel/pao": "^1.0.6",
         "laravel/pint": "^1.27",

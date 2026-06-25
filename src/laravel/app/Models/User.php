@@ -15,9 +15,13 @@ use Illuminate\Notifications\Notifiable;
 class User extends Authenticatable
 {
     /** @use HasFactory<UserFactory> */
+<<<<<<< HEAD
     use HasFactory;
 
     use Notifiable;
+=======
+    use HasFactory, Notifiable;
+>>>>>>> 3f7818ffec27ea3e7ea4919ef11e498f4f65b143
 
     /**
      * Get the attributes that should be cast.
